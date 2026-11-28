@@ -14,10 +14,6 @@
 
 [Finding an IDOR Vulnerability](https://github.com/XX4R/Exploiting-an-IDOR-Vulnerability)
 
-[Disk Forensic Examination Using Autopsy
-](https://github.com/XX4R/Disk-forensic-examination-using-Autopsy
-)
-
 <h1>💻IT/Help Desk Projects</h1>
 
 [ServiceNow IT Ticketing System](https://github.com/XX4R/ServiceNow-IT-Ticketing-System)
