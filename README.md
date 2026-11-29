@@ -1,17 +1,22 @@
 
 
-<h1>🧑🏽‍💻Cybersecurity Projects</h1>
+### Offensive Security 
 
-[MS17-010-SMBv1-Lab](https://github.com/XX4R/MS17-010-SMBv1-Lab)
+- [Windows Post-Exploitation with Havoc C2](https://github.com/XX4R/Havoc-C2-Post-Exploitation)
 
-[Havoc C2 Post Exploitation](https://github.com/XX4R/Havoc-C2-Post-Exploitation)
+- [MS17-010-SMBv1-Lab](https://github.com/XX4R/MS17-010-SMBv1-Lab)
 
-[Linux Log Analysis](https://github.com/XX4R/Linux-Log-Analysis)
+- [Web App Pentest - Weak Admin Credentials](https://github.com/XX4R/Web-App-Pentest-Weak-Admin-Credentials)
 
-[WebApp Pentesting Weak Admin Credentials
-](https://github.com/XX4R/Web-App-Pentest-Weak-Admin-Credentials
-)
+- [Finding an IDOR Vulnerability](https://github.com/XX4R/Exploiting-an-IDOR-Vulnerability)
 
-[Linux Privilege Escalation](https://github.com/XX4R/Linux-Privilege-Escalation)
+- [Linux Privilege Escalation](https://github.com/XX4R/Linux-Privilege-Escalation)
 
-[Finding an IDOR Vulnerability](https://github.com/XX4R/Exploiting-an-IDOR-Vulnerability)
+
+### Detection & Analysis 
+
+- [Linux Log Analysis](https://github.com/XX4R/Linux-Log-Analysis)
+
+### Tools & Scripts 
+
+- [Caesar Cipher Tool (Python)](https://github.com/XX4R/Caesar-Cipher-Tool)
