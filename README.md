@@ -15,10 +15,3 @@
 [Linux Privilege Escalation](https://github.com/XX4R/Linux-Privilege-Escalation)
 
 [Finding an IDOR Vulnerability](https://github.com/XX4R/Exploiting-an-IDOR-Vulnerability)
-
-<h1>💻IT/Help Desk Projects</h1>
-
-[ServiceNow IT Ticketing System](https://github.com/XX4R/ServiceNow-IT-Ticketing-System)
-
-[Active Directory](https://github.com/XX4R/Active-Directory/tree/main)
-
