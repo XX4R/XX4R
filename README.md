@@ -1,5 +1,3 @@
-
-
 ### Offensive Security 
 
 - [Windows Post-Exploitation with Havoc C2](https://github.com/XX4R/Havoc-C2-Post-Exploitation)
